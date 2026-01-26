@@ -1,0 +1,10 @@
+[project]
+name = "katha-search"
+version = "0.1.0"
+description = "Search through Punjabi Katha audio by Gurbani reference or semantic content"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]

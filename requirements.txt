@@ -1,0 +1,35 @@
+# Web framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+
+# HTTP & Scraping
+requests==2.32.0
+beautifulsoup4==4.12.0
+lxml==5.2.0
+aiohttp==3.10.0
+
+# Transcription
+groq==0.9.0
+
+# Vector database
+pinecone-client==5.0.0
+
+# Embeddings
+sentence-transformers==3.0.0
+
+# Cloudflare R2 (S3-compatible)
+boto3==1.35.0
+
+# Audio processing
+pydub==0.25.1
+noisereduce==3.0.0
+
+# Text matching
+rapidfuzz==3.9.0
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.66.0
+
+# Development
+pytest==8.3.0
